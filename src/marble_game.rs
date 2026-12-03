@@ -298,7 +298,7 @@ impl Game for MarbleGame {
         }
 
         camera.position = self.follow.position;
-        camera.target = self.marble.position();
+        camera.look_at(self.marble.position());
     }
 
     fn process_keyboard(&mut self, input: KeyboardInput) {
